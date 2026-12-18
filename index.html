@@ -1,0 +1,1579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Preview of Military.com VA Loan Solutions for Lenders. Reach veterans and service members ready to buy or refinance.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>VA Loan Solutions for Lenders (Preview)</title>
+  <link rel="icon" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCA1NCA5Ni43Ij4KICA8IS0tIEdlbmVyYXRvcjogQWRvYmUgSWxsdXN0cmF0b3IgMjkuNC4wLCBTVkcgRXhwb3J0IFBsdWctSW4gLiBTVkcgVmVyc2lvbjogMi4xLjAgQnVpbGQgMTUyKSAgLS0+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5zdDAgewogICAgICAgIGZpbGw6ICNlZDIxMjQ7CiAgICAgIH0KCiAgICAgIC5zdDEgewogICAgICAgIGZpbGw6ICMwMjUzOWI7CiAgICAgIH0KICAgIDwvc3R5bGU+CiAgPC9kZWZzPgogIDxnIGlkPSJDb21wb25lbnRzIj4KICAgIDxnIGlkPSJfNzQ5N2M3M2YtZDlmNi00ZTJjLWI0MWQtZWZlNTM1ZThlZTM4XzEiPgogICAgICA8ZyBpZD0iTWlsY29tLUJsdWUiPgogICAgICAgIDxyZWN0IGNsYXNzPSJzdDAiIHk9Ijg1LjkiIHdpZHRoPSI1NCIgaGVpZ2h0PSIxMC44Ii8+CiAgICAgIDwvZz4KICAgICAgPHBvbHlsaW5lIGNsYXNzPSJzdDEiIHBvaW50cz0iMTcuMiAwIDAgMCAwIDc3LjkgOS41IDc3LjkgOS41IDcuNyA5LjcgNy43IDIxLjggNzcuOSAzMi42IDc3LjkgNDMuNiA3LjcgNDMuOSA3LjcgNDMuOSA3Ny45IDU0IDc3LjkgNTQgMCAzNy4yIDAgMjcuMyA1OS4zIDI3LjEgNTkuMyIvPgogICAgPC9nPgogIDwvZz4KPC9zdmc+" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&amp;display=swap">
+  <style>
+:root {
+  --chrome-h: 110px;
+  --ink: #13233a;
+  --muted: #536275;
+  --line: #d8e0e8;
+  --navy: #0b2148;
+  --red: #d61d3b;
+  --red-dark: #b71731;
+  --link: #02519b;
+  --surface: #fff;
+  --soft: #f2f5f8;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-padding-top: calc(var(--chrome-h) + 12px); }
+
+body {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font: 400 16px/1.6 Roboto, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; }
+
+button, input, textarea { font: inherit; }
+
+[hidden] { display: none !important; }
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.sticky-chrome {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.preview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 42px;
+  padding: 8px 12px 8px 16px;
+  background: #13233a;
+  color: #e7eef8;
+  border-bottom: 2px solid var(--red);
+  font-size: 13.5px;
+  line-height: 1.4;
+}
+
+.preview-bar p { margin: 0; text-align: center; }
+
+.preview-bar strong {
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+
+.preview-dismiss {
+  flex: 0 0 auto;
+  width: 28px;
+  height: 28px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.preview-dismiss:hover { background: rgba(255, 255, 255, .12); }
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid #e1e8f0;
+}
+
+.site-header-inner,
+.footer-inner {
+  width: min(1280px, 100%);
+  margin-inline: auto;
+  padding-inline: 40px;
+}
+
+.site-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 68px;
+  padding-block: 10px;
+}
+
+.brand { display: flex; align-items: center; flex: 0 0 auto; text-decoration: none; }
+
+.brand-logo { display: block; height: 38px; width: auto; }
+
+.brand-logo--light { display: none; }
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-left: auto;
+  min-width: 0;
+}
+
+.site-nav a {
+  color: var(--ink);
+  font-size: 14.5px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-nav a:hover { color: var(--link); }
+
+.header-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 100px;
+  background: var(--red);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header-cta:hover { background: var(--red-dark); color: #fff; }
+
+.site-footer {
+  background: var(--navy);
+  color: #dbe7f6;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr;
+  gap: 36px;
+  padding-block: 40px 28px;
+}
+
+.footer-logo { display: block; height: 36px; width: auto; margin-bottom: 14px; }
+
+.footer-blurb { margin: 0; max-width: 360px; color: #c5d4e8; font-size: 14px; }
+
+.site-footer h2 {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.site-footer ul { margin: 0; padding: 0; list-style: none; }
+
+.site-footer li + li { margin-top: 8px; }
+
+.site-footer a { color: #dbe7f6; text-decoration: none; font-size: 14.5px; }
+
+.site-footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+
+.footer-base {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  padding: 16px 40px 22px;
+  border-top: 1px solid rgba(255, 255, 255, .12);
+  width: min(1280px, 100%);
+  margin-inline: auto;
+}
+
+.social { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+
+.social a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  padding: 4px 10px;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 100px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  text-decoration: none;
+}
+
+.social a:hover { background: rgba(255, 255, 255, .08); text-decoration: none; }
+
+.support-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 100px;
+  background: var(--red);
+  color: #fff !important;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+
+.support-link:hover { background: var(--red-dark); }
+
+:focus-visible { outline: 3px solid #509ee6; outline-offset: 3px; }
+
+/* Landing page, adapted from the live Military.com VA lenders stylesheet. */
+.va-lenders {
+  --vl-radius: 8px;
+  --vl-ink: #13233a;
+  --vl-muted: #536275;
+  --vl-surface: #fff;
+  --vl-soft: #f2f5f8;
+  --vl-line: #d8e0e8;
+  --vl-link: #02519b;
+  width: 100%;
+  color: var(--vl-ink);
+  background: var(--vl-surface);
+  font: 400 16px/1.6 Roboto, Arial, sans-serif;
+}
+
+.va-lenders *, .va-lenders *::before, .va-lenders *::after { box-sizing: border-box; }
+.va-lenders :is(h1, h2, h3, p, figure, ul) { margin: 0; padding: 0; }
+.va-lenders :is(h1, h2, h3) {
+  color: inherit;
+  font-family: inherit;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -.025em;
+  text-transform: none;
+}
+.va-lenders h2 { font-size: clamp(1.625rem, 2.8vw, 2rem); }
+.va-lenders h3 { font-size: 1.2rem; }
+.va-lenders p { color: inherit; font: inherit; }
+.va-lenders a { color: inherit; text-decoration: none; }
+.va-lenders section[id] { scroll-margin-top: 0; }
+.va-lenders .wrap { width: min(100%, 1280px); margin-inline: auto; padding-inline: 40px; }
+.va-lenders .section { padding-block: 64px; }
+.va-lenders .title { max-width: 820px; margin-bottom: 32px; text-wrap: balance; }
+.va-lenders .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 12px 24px;
+  max-width: 100%;
+  border: 1px solid transparent;
+  border-radius: 100px;
+  background: var(--red);
+  color: #fff;
+  font: 700 .9375rem/1.4 Roboto, Arial, sans-serif;
+  text-align: center;
+  transition: background-color .18s ease, transform .12s ease;
+}
+.va-lenders .btn:hover { background: var(--red-dark); color: #fff; text-decoration: none; }
+.va-lenders .btn:active { transform: scale(.98); }
+.va-lenders .btn svg { display: block; flex-shrink: 0; }
+.va-lenders .hero {
+  padding-block: 60px;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(135deg, #0b2148 0%, #013c75 100%);
+}
+.va-lenders h1 {
+  max-width: 1000px;
+  margin: 0 auto 24px;
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.va-lenders .lede { max-width: 600px; margin: 0 auto 28px; color: #dbe7f6; font-size: 1.125rem; }
+.va-lenders .hero-offer {
+  width: min(100%, 640px);
+  margin: 32px auto 0;
+  padding: 24px 28px 28px;
+  border: 1px solid rgba(200, 225, 255, .16);
+  border-radius: var(--vl-radius);
+  background: linear-gradient(135deg, #ffffff1f 0%, #ffffff0d 55%, #ffffff05 100%);
+  color: #fff;
+  box-shadow: 0 16px 40px rgba(0, 13, 35, .22), 0 4px 12px rgba(0, 13, 35, .08), inset 0 1px 0 rgba(255, 255, 255, .06);
+  transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .va-lenders .hero-offer:hover {
+    transform: translateY(-4px);
+    border-color: rgba(200, 225, 255, .32);
+    box-shadow: 0 22px 48px rgb(213 221 235 / 10%), 0 6px 16px rgba(0, 13, 35, .12), inset 0 1px 0 rgba(255, 255, 255, .1);
+  }
+}
+@supports ((backdrop-filter: blur(16px)) or (-webkit-backdrop-filter: blur(16px))) {
+  .va-lenders .hero-offer {
+    -webkit-backdrop-filter: blur(16px) saturate(120%);
+    backdrop-filter: blur(16px) saturate(120%);
+  }
+}
+.va-lenders .hero-offer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border: 0.5px solid #b7102c7d;
+  border-radius: 100px;
+  background: #fce8ed;
+  color: #b7102c;
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.va-lenders .hero-offer-badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50%;
+  background: var(--red);
+  animation: va-offer-dot-pulse 2s ease-in-out infinite;
+}
+@keyframes va-offer-dot-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .6; }
+}
+.va-lenders .hero-offer h2 {
+  margin: 12px 0 8px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+.va-lenders .hero-offer p { color: #f0f0f0; font-size: 1rem; line-height: 1.5; text-wrap: pretty; }
+.va-lenders .reach-metrics { padding-block: 36px; border-bottom: 1px solid var(--vl-line); background: var(--vl-surface); }
+.va-lenders .stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px; text-align: center; }
+.va-lenders .stat .num {
+  margin-bottom: 12px;
+  color: var(--vl-link);
+  font-size: clamp(2rem, 3vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+.va-lenders .stat p { max-width: 220px; margin-inline: auto; color: var(--vl-muted); font-size: .9375rem; line-height: 1.5; }
+.va-lenders .trust-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+.va-lenders .feature-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 20px;
+  border-radius: var(--vl-radius);
+  color: var(--vl-link);
+  background: var(--vl-soft);
+}
+.va-lenders .feature-icon svg { display: block; }
+.va-lenders .trust-strip h3 { margin-bottom: 12px; font-size: 1.125rem; }
+.va-lenders .trust-strip p { color: var(--vl-muted); font-size: .9375rem; }
+.va-lenders .trust-head { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.va-lenders .community .trust-strip { margin-top: 32px; }
+.va-lenders .trust-head .title { margin-bottom: 0; }
+.va-lenders .eyebrow {
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: 12px;
+  padding: 4px 10px;
+  border: 1px solid #02519b26;
+  border-radius: 100px;
+  background: #02519b0a;
+  color: var(--vl-link);
+  font-size: .6875rem;
+  font-weight: 700;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+}
+.va-lenders .section-heading { margin-bottom: 28px; }
+.va-lenders .section-heading .title { max-width: 760px; margin-bottom: 0; }
+.va-lenders .section-intro { margin-top: 16px; color: var(--vl-muted); }
+.va-lenders .lq { background: var(--vl-soft); }
+.va-lenders .lq .section-heading .title { max-width: none; text-wrap: wrap; }
+.va-lenders .learn-grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 32px; align-items: stretch; }
+.va-lenders .qual { align-self: center; min-width: 0; }
+.va-lenders .qual ul { list-style: none; margin: 0; }
+.va-lenders .qual li { position: relative; padding: 20px 0 0 30px; font-size: .9375rem; color: var(--vl-muted); }
+.va-lenders .qual li:first-child { padding-top: 0; }
+.va-lenders .qual li strong { display: block; margin-bottom: 4px; color: var(--vl-ink); font-weight: 600; }
+.va-lenders .qual li::before {
+  content: "✓";
+  position: absolute;
+  top: 22px;
+  left: 0;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #02519b;
+  color: #fff;
+  font-size: .75rem;
+  font-weight: 700;
+}
+.va-lenders .qual li:first-child::before { top: 2px; }
+.va-lenders .audience-proof {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid var(--vl-line);
+  border-radius: var(--vl-radius);
+  background: var(--vl-surface);
+  text-align: left;
+}
+.va-lenders .audience-proof h3 { text-align: center; margin: 0 0 20px; font-size: clamp(1.375rem, 2.5vw, 1.625rem); }
+.va-lenders .proof-group + .proof-group { margin-top: 20px; }
+.va-lenders .group-label { text-align: center; margin-bottom: 16px; color: var(--vl-ink); font-size: 1rem; font-weight: 600; }
+.va-lenders .proof-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 0; }
+.va-lenders .proof-stat { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; }
+.va-lenders .proof-stat .proof-label { width: 100%; max-width: 160px; min-height: 3em; color: var(--vl-muted); font-size: .8125rem; line-height: 1.5; text-align: center; }
+.va-lenders .proof-stat .proof-value {
+  margin: 0;
+  color: var(--vl-link);
+  font-size: clamp(1.5rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.04em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.va-lenders .audience-proof .section-cta { margin-top: auto; padding-top: 20px; }
+.va-lenders .audience-proof .btn { width: 100%; }
+.va-lenders .metrics-panel {
+  position: relative;
+  container-type: inline-size;
+  container-name: lead-metrics;
+  min-width: 0;
+  border: 1px solid var(--vl-line);
+  border-radius: var(--vl-radius);
+  overflow: hidden;
+}
+.va-lenders .metrics-table-wrap { position: relative; width: 100%; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.va-lenders .metrics-table {
+  min-width: 540px;
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin: 0;
+  color: var(--vl-ink);
+  font: inherit;
+  text-align: left;
+}
+.va-lenders .metrics-table caption { padding: 24px; text-align: left; color: var(--vl-ink); font-size: 1rem; font-weight: 600; }
+.va-lenders .metrics-table th, .va-lenders .metrics-table td {
+  padding: 14px 16px;
+  border: 0;
+  border-bottom: 1px solid var(--vl-line);
+  vertical-align: middle;
+  font-size: .9375rem;
+}
+.va-lenders .metrics-table thead th { background: var(--vl-soft); color: var(--vl-muted); font-size: .875rem; font-weight: 600; text-align: left; }
+.va-lenders .metrics-table thead th:first-child { width: 48%; }
+.va-lenders .metrics-table thead th:not(:first-child) { width: 26%; text-align: center; padding-block: 18px; }
+.va-lenders .comparison-heading { display: block; color: var(--vl-link); font-size: 1.125rem; font-weight: 700; }
+.va-lenders .comparison-description { display: block; margin-top: 6px; font-size: .75rem; font-weight: 400; }
+.va-lenders .metrics-table tbody th { text-align: left; font-weight: 500; }
+.va-lenders .metrics-table td { text-align: center; }
+.va-lenders .metrics-table tbody tr:nth-child(even) { background: color-mix(in srgb, var(--vl-soft) 45%, var(--vl-surface)); }
+.va-lenders .metrics-table tbody tr:hover { background: var(--vl-soft); }
+.va-lenders .metrics-table--locked tbody td { filter: blur(5px); user-select: none; }
+.va-lenders .metric-value { color: var(--vl-link); font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.va-lenders .metrics-locked-cta {
+  position: absolute;
+  z-index: 1;
+  top: 65%;
+  left: 74%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(360px, calc(52% - 24px));
+  padding: 36px;
+  border: 1px solid var(--vl-line);
+  border-radius: var(--vl-radius);
+  background: #fff;
+  box-shadow: 0 8px 24px #13233a1f;
+  color: var(--vl-ink);
+  text-align: center;
+  text-decoration: none;
+  transition: box-shadow .18s ease, transform .18s ease;
+}
+.va-lenders .metrics-locked-cta:hover {
+  box-shadow: 0 10px 28px #13233a35;
+  transform: translate(-50%, -50%) translateY(-2px);
+  text-decoration: none;
+}
+.va-lenders .metrics-locked-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 8px;
+  border-radius: 50%;
+  background: #013c75;
+  color: #fff;
+}
+.va-lenders .metrics-locked-title { color: #013c75; font: 700 1.0625rem/1.3 Roboto, Arial, sans-serif; }
+.va-lenders .metrics-locked-description { margin: 4px 0 12px; color: var(--vl-muted); font-size: .8125rem; line-height: 1.4; }
+.va-lenders .metrics-locked-cta__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 16px;
+  border-radius: 100px;
+  background: var(--red);
+  color: #fff;
+  font: 700 .8125rem/1.4 Roboto, Arial, sans-serif;
+  max-width: 100%;
+}
+.va-lenders .metrics-locked-cta:hover .metrics-locked-cta__button { background: var(--red-dark); }
+.va-lenders .metrics-locked-cta svg { display: block; flex-shrink: 0; }
+.va-lenders .statement { padding-block: 16px 64px; }
+.va-lenders .statement .actions { margin-top: 24px; }
+.va-lenders .statement-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.4fr); gap: 64px; align-items: start; }
+.va-lenders .statement-heading h2 { max-width: 360px; }
+.va-lenders .big { margin-bottom: 20px; font-size: 1.125rem; font-weight: 500; line-height: 1.6; }
+.va-lenders .sub { color: var(--vl-muted); font-size: .9375rem; }
+.va-lenders .outcome-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  margin-top: 28px;
+  list-style: none;
+  color: var(--vl-ink);
+  font-size: .9375rem;
+  font-weight: 600;
+}
+.va-lenders .outcome-list li { display: flex; align-items: center; gap: 10px; }
+.va-lenders .outcome-list li::before {
+  content: "✓";
+  display: grid;
+  place-items: center;
+  flex: 0 0 20px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #e3effb;
+  color: var(--vl-link);
+  font-size: .75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.va-lenders .contact-section { padding-block: 56px 48px; background: var(--vl-soft); border-top: 1px solid var(--vl-line); }
+.va-lenders .contact-grid { display: grid; justify-items: center; gap: 24px; }
+.va-lenders .contact-copy { width: 100%; max-width: 760px; margin-inline: auto; text-align: center; }
+.va-lenders .contact-copy .title { margin: 0 auto 16px; }
+.va-lenders .contact-copy p:not(.eyebrow) { color: var(--vl-muted); }
+.va-lenders .contact-form-panel { width: 100%; max-width: 740px; }
+
+.mlt-sales-contact {
+  background: var(--vl-surface);
+  border: 1px solid var(--vl-line);
+  border-radius: var(--vl-radius);
+  box-shadow: 0 4px 20px #13233a0a;
+  overflow: hidden;
+}
+.mlt-sales-contact__form { position: relative; padding: 24px; }
+.mlt-sales-contact__hint { margin: 0 0 16px; color: var(--vl-muted); font-size: .875rem; line-height: 1.5; }
+.mlt-sales-contact__fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 16px; }
+.mlt-sales-contact label,
+.field-label {
+  display: block;
+  color: var(--vl-ink);
+  font-size: 14px;
+  font-weight: 600;
+}
+.mlt-sales-contact input:not([type="checkbox"]):not([type="radio"]),
+.mlt-sales-contact textarea {
+  display: block;
+  width: 100%;
+  margin: 6px 0 0;
+  padding: 8px 12px;
+  border: 1px solid #b7c5d1;
+  border-radius: var(--vl-radius);
+  background: var(--vl-soft);
+  color: var(--vl-ink);
+  font: 400 16px/1.4 Roboto, Arial, sans-serif;
+}
+.mlt-sales-contact input:not([type="checkbox"]):not([type="radio"]) { height: 40px; }
+.mlt-sales-contact textarea { min-height: 96px; height: 96px; resize: vertical; }
+.mlt-sales-contact input::placeholder,
+.mlt-sales-contact textarea::placeholder { color: #7d8fa3; font-size: 13px; opacity: 1; }
+.mlt-sales-contact input:not([type="checkbox"]):not([type="radio"]):focus,
+.mlt-sales-contact textarea:focus {
+  background: var(--vl-surface);
+  border-color: var(--vl-link);
+  outline: 3px solid #75abe0;
+  outline-offset: 1px;
+}
+.mlt-sales-contact input[aria-invalid="true"],
+.mlt-sales-contact textarea[aria-invalid="true"] {
+  background: #fff1f1;
+  border-color: #c43131;
+  box-shadow: 0 0 0 1px #c43131;
+}
+.field--nmls { min-width: 0; }
+.segment {
+  display: flex;
+  gap: 2px;
+  margin-top: 6px;
+  padding: 3px;
+  border-radius: 8px;
+  background: #e4ebf2;
+}
+.segment-opt { position: relative; flex: 1 1 0; margin: 0; font-weight: 600; cursor: pointer; }
+.segment-opt input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.segment-opt span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 32px;
+  border-radius: 6px;
+  color: var(--vl-muted);
+  font-size: 13px;
+  font-weight: 600;
+}
+.segment-opt input:checked + span {
+  background: #fff;
+  color: #0b2148;
+  box-shadow: 0 1px 2px rgba(19, 35, 58, .16);
+}
+.segment-opt input:focus-visible + span { outline: 3px solid #509ee6; outline-offset: 2px; }
+.optional {
+  color: var(--vl-muted);
+  font-size: .86em;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.field-help { margin: 6px 0 0; color: var(--vl-muted); font-size: 12.5px; font-weight: 400; line-height: 1.45; }
+.field-error { display: block; margin-top: 6px; color: #9f1d2d; font-size: 12.5px; font-weight: 500; line-height: 1.4; }
+.goals-field { margin-bottom: 4px; }
+.mlt-sales-contact__trap {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+}
+.mlt-sales-contact__consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+  color: var(--vl-muted);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.55;
+  cursor: pointer;
+}
+.mlt-sales-contact__consent input {
+  width: 18px;
+  height: 18px;
+  margin: 2px 0 0;
+  flex: 0 0 auto;
+  accent-color: #02519b;
+}
+.mlt-sales-contact__consent.is-invalid {
+  padding: 10px;
+  border: 1px solid #c43131;
+  border-radius: 6px;
+  background: #fff1f1;
+  color: #842020;
+}
+.mlt-sales-contact__privacy { display: inline; }
+.mlt-sales-contact__privacy a { color: var(--vl-link); text-decoration: underline; text-underline-offset: 3px; }
+.form-banner {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border: 1px solid #edc4ca;
+  border-radius: 6px;
+  background: #fff1f2;
+  color: #7b1c27;
+  font-size: 14px;
+  font-weight: 600;
+}
+[data-sales-submit] {
+  display: block;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 20px;
+  border: 0;
+  border-radius: 100px;
+  background: var(--red);
+  color: #fff;
+  cursor: pointer;
+  font: 700 .9375rem/1.4 Roboto, Arial, sans-serif;
+  transition: background-color .18s ease, transform .12s ease;
+}
+[data-sales-submit]:hover { background: var(--red-dark); }
+[data-sales-submit]:active { transform: scale(.98); }
+.submit-note { margin: 10px 0 0; color: var(--vl-muted); font-size: 12.5px; text-align: center; }
+.mlt-sales-contact__result {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 36px 24px 32px;
+  text-align: center;
+}
+.mlt-sales-contact__result-icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #e0f3eb;
+  color: #237d53;
+}
+.mlt-sales-contact__result h3 {
+  margin: 18px 0 8px;
+  color: var(--vl-link);
+  font: 700 2rem/1.2 Roboto, Arial, sans-serif;
+}
+.mlt-sales-contact__result > p { max-width: 460px; margin: 0 0 20px; color: var(--vl-muted); }
+.preview-summary {
+  width: min(100%, 480px);
+  margin: 0 0 22px;
+  border: 1px solid var(--vl-line);
+  border-radius: var(--vl-radius);
+  overflow: hidden;
+  text-align: left;
+}
+.preview-summary div {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  gap: 8px 12px;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--vl-line);
+  font-size: 14px;
+}
+.preview-summary div:last-child { border-bottom: 0; }
+.preview-summary div:nth-child(even) { background: color-mix(in srgb, var(--vl-soft) 55%, var(--vl-surface)); }
+.preview-summary dt { margin: 0; color: var(--vl-muted); font-weight: 600; }
+.preview-summary dd { margin: 0; color: var(--vl-ink); overflow-wrap: anywhere; white-space: pre-wrap; }
+.result-reset {
+  min-height: 48px;
+  padding: 12px 24px;
+  border: 2px solid var(--vl-link);
+  border-radius: 100px;
+  background: transparent;
+  color: var(--vl-link);
+  cursor: pointer;
+  font: 700 .9375rem/1.4 Roboto, Arial, sans-serif;
+}
+.result-reset:hover { background: var(--vl-soft); }
+
+@media (max-width: 900px) {
+  .va-lenders .stats { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; }
+  .va-lenders .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
+  .va-lenders .learn-grid, .va-lenders .statement-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .va-lenders .statement-heading h2 { max-width: none; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 1040px) {
+  .site-header-inner { flex-wrap: wrap; padding-inline: 20px; }
+  .site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    column-gap: 16px;
+    row-gap: 4px;
+    padding-bottom: 6px;
+  }
+  .header-cta { margin-left: auto; }
+}
+
+@media (max-width: 600px) {
+  .site-header-inner, .footer-inner, .footer-base, .va-lenders .wrap { padding-inline: 20px; }
+  .site-nav { column-gap: 12px; }
+  .site-nav a { font-size: 13.5px; }
+  .va-lenders .hero-offer { margin-top: 24px; padding: 20px 16px 24px; }
+  .va-lenders .hero-offer p { font-size: .9375rem; }
+  .va-lenders .hero, .va-lenders .section, .va-lenders .statement { padding-block: 48px; }
+  .va-lenders .reach-metrics { padding-block: 28px; }
+  .va-lenders .title, .va-lenders .section-heading { margin-bottom: 24px; }
+  .va-lenders .trust-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .va-lenders .community .trust-strip { margin-top: 28px; row-gap: 32px; }
+  .va-lenders .feature-icon { margin-bottom: 12px; }
+  .va-lenders .trust-strip h3 { margin-bottom: 8px; }
+  .va-lenders .section-intro { margin-top: 12px; }
+  .va-lenders .outcome-list { flex-direction: column; gap: 12px; margin-top: 24px; }
+  .va-lenders .stats, .va-lenders .trust-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 20px; }
+  .va-lenders .stat:last-child { grid-column: 1 / -1; max-width: 240px; justify-self: center; }
+  .va-lenders .audience-proof { padding: 24px 20px; }
+  .va-lenders .proof-stats { gap: 12px; }
+  .va-lenders .proof-stat .proof-value { font-size: clamp(1.25rem, 4.8vw, 1.75rem); }
+  .va-lenders .contact-section { padding-block: 40px 36px; }
+  .mlt-sales-contact__form { padding: 24px 16px; }
+  .mlt-sales-contact__fields { grid-template-columns: minmax(0, 1fr); }
+  .footer-inner { grid-template-columns: 1fr; padding-top: 32px; }
+  .preview-summary div { grid-template-columns: 1fr; gap: 2px; }
+  .result-reset, .header-cta { width: auto; }
+  .va-lenders .metrics-table { min-width: 540px; }
+  .va-lenders .metrics-table caption { padding: 18px 16px; font-size: .875rem; }
+  .va-lenders .metrics-table th, .va-lenders .metrics-table td { padding: 14px 8px; font-size: .75rem; }
+  .va-lenders .metrics-locked-cta {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: auto;
+    margin: 16px 12px;
+    padding: 20px 16px;
+  }
+  .va-lenders .metrics-locked-cta:hover { transform: none; }
+  .va-lenders .metrics-locked-cta__button { width: 100%; max-width: 280px; }
+}
+@media (max-width: 360px) {
+  .site-header-inner { gap: 8px; }
+  .brand-logo { height: 32px; }
+  .header-cta { padding: 8px 12px; font-size: 13px; }
+}
+
+@container lead-metrics (max-width: 600px) {
+  .va-lenders .metrics-locked-cta {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: auto;
+    margin: 16px 12px;
+    padding: 20px 16px;
+  }
+  .va-lenders .metrics-locked-cta:hover { transform: none; }
+}
+
+@media (prefers-color-scheme: dark) {
+  html { color-scheme: dark; }
+  body { background: #111c2c; color: #edf3fa; }
+  .site-header { background: #111c2c; border-bottom-color: #394b62; }
+  .brand-logo--dark { display: none; }
+  .brand-logo--light { display: block; }
+  .site-nav a { color: #edf3fa; }
+  .va-lenders {
+    color-scheme: dark;
+    --vl-ink: #edf3fa;
+    --vl-muted: #b8c6d8;
+    --vl-surface: #111c2c;
+    --vl-soft: #1b2a3e;
+    --vl-line: #394b62;
+    --vl-link: #8dc5ff;
+  }
+  .va-lenders .eyebrow { border-color: #8dc5ff40; background: #8dc5ff12; }
+  .va-lenders .outcome-list li::before { background: #233e5c; color: var(--vl-link); }
+  .va-lenders .metrics-locked-cta { border-color: #41566f; background: #17283d; box-shadow: 0 8px 24px #0000004d; color: var(--vl-ink); }
+  .va-lenders .metrics-locked-cta:hover { background: #1d3048; }
+  .va-lenders .metrics-locked-icon { background: #02519b; }
+  .va-lenders .metrics-locked-title { color: var(--vl-link); }
+  .mlt-sales-contact { box-shadow: none; }
+  .mlt-sales-contact input:not([type="checkbox"]):not([type="radio"]),
+  .mlt-sales-contact textarea { border-color: var(--vl-line); }
+  .mlt-sales-contact input[aria-invalid="true"],
+  .mlt-sales-contact textarea[aria-invalid="true"] {
+    background: #321e2a;
+    border-color: #f08090;
+    box-shadow: 0 0 0 1px #f08090;
+    color: #ffd6dc;
+  }
+  .segment { background: #0d1726; }
+  .segment-opt input:checked + span { background: #24364d; color: #edf3fa; box-shadow: none; }
+  .field-error { color: #ffb4bc; }
+  .mlt-sales-contact__consent.is-invalid { background: #321e2a; border-color: #f08090; color: #ffd6dc; }
+  .form-banner { background: #321e2a; border-color: #f08090; color: #ffd6dc; }
+  .mlt-sales-contact__result-icon { background: #163528; color: #8bdab4; }
+  .site-footer { background: #0a1628; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .va-lenders .btn,
+  .va-lenders .hero-offer,
+  .va-lenders .metrics-locked-cta,
+  [data-sales-submit] { transition: none; }
+  .va-lenders .hero-offer:hover,
+  .va-lenders .btn:active,
+  [data-sales-submit]:active { transform: none; }
+  .va-lenders .hero-offer-badge::before { animation: none; }
+}
+
+  </style>
+</head>
+<body>
+  <div class="sticky-chrome">
+  <div class="preview-bar" data-preview-bar role="note">
+    <p><strong>Preview Mode</strong> — edits here do not affect the live Military.com page</p>
+    <button class="preview-dismiss" type="button" data-preview-dismiss aria-label="Dismiss preview notice">&times;</button>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="site-header-inner">
+      <a class="brand" href="#top">
+        <span class="sr-only">Military.com</span>
+        <img class="brand-logo brand-logo--dark" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz48c3ZnIGlkPSJMYXllcl8yIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB2aWV3Qm94PSIwIDAgMTUzLjQgNDEuNiI+PGRlZnM+PGNsaXBQYXRoIGlkPSJjbGlwcGF0aCI+PHJlY3Qgd2lkdGg9IjE1My40IiBoZWlnaHQ9IjQxLjYiIHN0eWxlPSJmaWxsOm5vbmU7Ii8+PC9jbGlwUGF0aD48Y2xpcFBhdGggaWQ9ImNsaXBwYXRoLTEiPjxyZWN0IHdpZHRoPSIxNTMuNCIgaGVpZ2h0PSI0MS42IiBzdHlsZT0iZmlsbDpub25lOyIvPjwvY2xpcFBhdGg+PGNsaXBQYXRoIGlkPSJjbGlwcGF0aC0yIj48cmVjdCB3aWR0aD0iMTUzLjQiIGhlaWdodD0iNDEuNiIgc3R5bGU9ImZpbGw6bm9uZTsiLz48L2NsaXBQYXRoPjxjbGlwUGF0aCBpZD0iY2xpcHBhdGgtMyI+PHJlY3Qgd2lkdGg9IjE1My40IiBoZWlnaHQ9IjQxLjYiIHN0eWxlPSJmaWxsOm5vbmU7Ii8+PC9jbGlwUGF0aD48Y2xpcFBhdGggaWQ9ImNsaXBwYXRoLTQiPjxyZWN0IHdpZHRoPSIxNTMuNCIgaGVpZ2h0PSI0MS42IiBzdHlsZT0iZmlsbDpub25lOyIvPjwvY2xpcFBhdGg+PGNsaXBQYXRoIGlkPSJjbGlwcGF0aC01Ij48cmVjdCB3aWR0aD0iMTUzLjQiIGhlaWdodD0iNDEuNiIgc3R5bGU9ImZpbGw6bm9uZTsiLz48L2NsaXBQYXRoPjxjbGlwUGF0aCBpZD0iY2xpcHBhdGgtNiI+PHJlY3Qgd2lkdGg9IjE1My40IiBoZWlnaHQ9IjQxLjYiIHN0eWxlPSJmaWxsOm5vbmU7Ii8+PC9jbGlwUGF0aD48Y2xpcFBhdGggaWQ9ImNsaXBwYXRoLTciPjxyZWN0IHdpZHRoPSIxNTMuNCIgaGVpZ2h0PSI0MS42IiBzdHlsZT0iZmlsbDpub25lOyIvPjwvY2xpcFBhdGg+PGNsaXBQYXRoIGlkPSJjbGlwcGF0aC04Ij48cmVjdCB3aWR0aD0iMTUzLjQiIGhlaWdodD0iNDEuNiIgc3R5bGU9ImZpbGw6bm9uZTsiLz48L2NsaXBQYXRoPjxjbGlwUGF0aCBpZD0iY2xpcHBhdGgtOSI+PHJlY3Qgd2lkdGg9IjE1My40IiBoZWlnaHQ9IjQxLjYiIHN0eWxlPSJmaWxsOm5vbmU7Ii8+PC9jbGlwUGF0aD48Y2xpcFBhdGggaWQ9ImNsaXBwYXRoLTEwIj48cmVjdCB3aWR0aD0iMTUzLjQiIGhlaWdodD0iNDEuNiIgc3R5bGU9ImZpbGw6bm9uZTsiLz48L2NsaXBQYXRoPjxjbGlwUGF0aCBpZD0iY2xpcHBhdGgtMTEiPjxyZWN0IHdpZHRoPSIxNTMuNCIgaGVpZ2h0PSI0MS42IiBzdHlsZT0iZmlsbDpub25lOyIvPjwvY2xpcFBhdGg+PGNsaXBQYXRoIGlkPSJjbGlwcGF0aC0xMiI+PHJlY3Qgd2lkdGg9IjE1My40IiBoZWlnaHQ9IjQxLjYiIHN0eWxlPSJmaWxsOm5vbmU7Ii8+PC9jbGlwUGF0aD48Y2xpcFBhdGggaWQ9ImNsaXBwYXRoLTEzIj48cmVjdCB3aWR0aD0iMTUzLjQiIGhlaWdodD0iNDEuNiIgc3R5bGU9ImZpbGw6bm9uZTsiLz48L2NsaXBQYXRoPjxjbGlwUGF0aCBpZD0iY2xpcHBhdGgtMTQiPjxyZWN0IHdpZHRoPSIxNTMuNCIgaGVpZ2h0PSI0MS42IiBzdHlsZT0iZmlsbDpub25lOyIvPjwvY2xpcFBhdGg+PC9kZWZzPjxnIGlkPSJDb21wb25lbnRzIj48ZyBpZD0iXzJkMDU0MGZhLTIyMjctNDVjNC04ZGYxLTBkY2U2MTY4MDFlM18xIj48ZyBzdHlsZT0iY2xpcC1wYXRoOnVybCgjY2xpcHBhdGgpOyI+PHBvbHlnb24gcG9pbnRzPSI1MC4zIDAgNTAuMyAzLjYgNTYuNSAxLjQgNTYuNSA0LjYgMTUzLjQgNC42IDE1My40IDAgNTAuMyAwIiBzdHlsZT0iZmlsbDojMDE1NjllOyIvPjwvZz48ZyBzdHlsZT0iY2xpcC1wYXRoOnVybCgjY2xpcHBhdGgtMSk7Ij48cGF0aCBkPSJNMCwzN3Y0LjZoODMuM2wxLjEtNC42SDBaTTkzLjUsMzdsLTEuMSw0LjZoNjF2LTQuNnMtNTkuOSwwLTU5LjksMFoiIHN0eWxlPSJmaWxsOiMwMTU2OWU7Ii8+PC9nPjxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNjbGlwcGF0aC0yKTsiPjxyZWN0IHg9Ijk1LjkiIHk9IjI3LjgiIHdpZHRoPSI1LjQiIGhlaWdodD0iNS40IiBzdHlsZT0iZmlsbDojZWUyYTI4OyIvPjwvZz48ZyBzdHlsZT0iY2xpcC1wYXRoOnVybCgjY2xpcHBhdGgtMyk7Ij48cG9seWdvbiBwb2ludHM9IjE1LjkgMCAxMS42IDI1LjMgMTEuNiAyNS4zIDcuMyAwIDAgMCAwIDMzLjIgNC4xIDMzLjIgNC4xIDMuMyA0LjIgMy4zIDkuMyAzMy4yIDEzLjkgMzMuMiAxOC42IDMuMyAxOC43IDMuMyAxOC43IDMzLjIgMjMgMzMuMiAyMyAwIDE1LjkgMCIgc3R5bGU9ImZpbGw6IzAxNTY5ZTsiLz48L2c+PGcgc3R5bGU9ImNsaXAtcGF0aDp1cmwoI2NsaXBwYXRoLTQpOyI+PHBhdGggZD0iTTI2LjQsMzMuMmg0LjNWMTAuMWgtNC4zczAsMjMuMSwwLDIzLjFaTTI2LjQsNC42aDQuM1YwaC00LjNzMCw0LjYsMCw0LjZaIiBzdHlsZT0iZmlsbDojMDE1NjllOyIvPjwvZz48ZyBzdHlsZT0iY2xpcC1wYXRoOnVybCgjY2xpcHBhdGgtNSk7Ij48cmVjdCB4PSIzNC4yIiB3aWR0aD0iNC4zIiBoZWlnaHQ9IjMzLjIiIHN0eWxlPSJmaWxsOiMwMTU2OWU7Ii8+PC9nPjxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNjbGlwcGF0aC02KTsiPjxwYXRoIGQ9Ik00MS45LDMzLjJoNC4zVjEwLjFoLTQuM3YyMy4xWk00MS45LDQuNmg0LjNWMGgtNC4zdjQuNloiIHN0eWxlPSJmaWxsOiMwMTU2OWU7Ii8+PC9nPjxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNjbGlwcGF0aC03KTsiPjxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNjbGlwcGF0aC04KTsiPjxwYXRoIGQ9Ik01MC4zLDMwLjFjMCwyLjEsMS4yLDMuMSw0LjcsMy4xczIuMywwLDIuOC0uMXYtM2MtLjMsMC0uNi4xLTEuMS4xLTEuMywwLTIuMS0uMy0yLjEtMi4xdi0xNWgyLjd2LTNoLTIuN3YtNS45bC00LjMsMS41djQuNGgtMi4ydjNoMi4ydjE3aDBaIiBzdHlsZT0iZmlsbDojMDE1NjllOyIvPjwvZz48ZyBzdHlsZT0iY2xpcC1wYXRoOnVybCgjY2xpcHBhdGgtOSk7Ij48cGF0aCBkPSJNNTguOCwxN2g0LjN2LTIuMWMwLTEuNC42LTEuOSwxLjgtMS45czEuOC45LDEuOCwyLjJ2My43Yy01LDAtNS43LjQtNi43LDEuNC0xLjIsMS4yLTEuNiwyLjMtMS42LDYuOXMxLjcsNi4zLDQuMiw2LjMsMi4zLS41LDMuMS0xLjJjLjUtLjUuOC0uOSwxLjItMS40djIuNGg0LjFWMTUuNWMwLTQuMS0yLjItNS42LTYuMS01LjZzLTYuMiwxLjYtNi4yLDV2Mi4xaC4xWk02Ni43LDIxLjl2NmMwLDEuNi0uOCwyLjctMi4zLDIuN3MtMS43LS41LTEuNy0zLjkuNi00LjgsMi42LTQuOGMwLDAsMS40LDAsMS40LDBaIiBzdHlsZT0iZmlsbDojMDE1NjllOyIvPjwvZz48ZyBzdHlsZT0iY2xpcC1wYXRoOnVybCgjY2xpcHBhdGgtMTApOyI+PHBhdGggZD0iTTc0LjEsMzMuMmg0LjN2LTE2LjFjMC0yLjQsMS42LTMsMy43LTN2LTQuM2MtMi4xLDAtMi45LjUtMy45LDIuN2gwdi0yLjRoLTR2MjMuMWgtLjFaIiBzdHlsZT0iZmlsbDojMDE1NjllOyIvPjwvZz48ZyBzdHlsZT0iY2xpcC1wYXRoOnVybCgjY2xpcHBhdGgtMTEpOyI+PHBvbHlnb24gcG9pbnRzPSI4Ny45IDMyLjkgODUuOSA0MS42IDg5LjkgNDEuNiA5Ny41IDEwLjEgOTMuMiAxMC4xIDkwLjIgMjYuOCA5MC4yIDI2LjggODcuMyAxMC4xIDgyLjcgMTAuMSA4Ny45IDMyLjkiIHN0eWxlPSJmaWxsOiMwMTU2OWU7Ii8+PC9nPjxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNjbGlwcGF0aC0xMik7Ij48cGF0aCBkPSJNMTAzLjcsMjcuN2MwLDQuMywyLjksNS43LDYuMSw1LjdzNS42LTEuMSw1LjYtNC41di0zLjVoLTQuMXYyLjhjMCwxLjQtLjUsMi4zLTEuNywyLjNzLTEuNy0uOC0xLjctMi4ydi0xMi43YzAtMS44LjYtMi43LDEuNy0yLjdzMS43LjcsMS43LDIuNXYyLjVoNC4xdi0zLjVjMC0yLjctMS43LTQuNi01LjYtNC42cy02LjEsMi4zLTYuMSw2LjJ2MTEuN1oiIHN0eWxlPSJmaWxsOiMwMTU2OWU7Ii8+PC9nPjxnIHN0eWxlPSJjbGlwLXBhdGg6dXJsKCNjbGlwcGF0aC0xMyk7Ij48cGF0aCBkPSJNMTE3LjksMjcuN2MwLDQuMywyLjksNS43LDYuMiw1LjdzNi4xLTIuMyw2LjEtNi4ydi0xMS42YzAtNC4zLTIuOS01LjctNi4yLTUuN3MtNi4xLDIuMy02LjEsNi4ydjExLjZaTTEyMi4yLDE1LjhjMC0xLjguNS0yLjksMS44LTIuOXMxLjgsMS4xLDEuOCwyLjl2MTEuOGMwLDEuOC0uNSwyLjktMS44LDIuOXMtMS44LTEuMS0xLjgtMi45YzAsMCwwLTExLjgsMC0xMS44WiIgc3R5bGU9ImZpbGw6IzAxNTY5ZTsiLz48L2c+PGcgc3R5bGU9ImNsaXAtcGF0aDp1cmwoI2NsaXBwYXRoLTE0KTsiPjxwYXRoIGQ9Ik0xMzMuMywzMy4yaDQuM1YxNS42YzAtMS44LjgtMi40LDEuOS0yLjRzMS43LjksMS43LDIuMXYxOGg0LjNWMTUuNmMwLTEuOC44LTIuNCwxLjktMi40czEuNy45LDEuNywyLjF2MThoNC4zVjE0LjRjMC0zLjQtMS45LTQuNS00LjItNC41cy0zLjEsMS4xLTMuOCwyLjJjLS45LTEuNS0yLjMtMi4yLTMuOC0yLjJzLTMuNCwxLTQuMSwyLjJoMHYtMS45aC00LjF2MjMuMWwtLjEtLjFaIiBzdHlsZT0iZmlsbDojMDE1NjllOyIvPjwvZz48L2c+PC9nPjwvZz48L3N2Zz4=" alt="" width="153" height="42">
+        <img class="brand-logo brand-logo--light" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAxNTMuNCA0MS42Ij4KICA8IS0tIEdlbmVyYXRvcjogQWRvYmUgSWxsdXN0cmF0b3IgMzAuMi4xLCBTVkcgRXhwb3J0IFBsdWctSW4gLiBTVkcgVmVyc2lvbjogMi4xLjEgQnVpbGQgMSkgIC0tPgogIDxwb2x5Z29uIHBvaW50cz0iNTAuMyAwIDUwLjMgMy42IDU2LjUgMS40IDU2LjUgNC42IDE1My40IDQuNiAxNTMuNCAwIDUwLjMgMCIgZmlsbD0iI2ZmZiIvPgogIDxwYXRoIGQ9Ik0wLDM3djQuNmg4My4zbDEuMS00LjZIMFpNOTMuNSwzN2wtMS4xLDQuNmg2MXYtNC42aC01OS45WiIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9Ijk1LjkiIHk9IjI3LjgiIHdpZHRoPSI1LjQiIGhlaWdodD0iNS40IiBmaWxsPSIjZWUyYTI4Ii8+CiAgPHBvbHlnb24gcG9pbnRzPSIxNS45IDAgMTEuNiAyNS4zIDExLjYgMjUuMyA3LjMgMCAwIDAgMCAzMy4yIDQuMSAzMy4yIDQuMSAzLjMgNC4yIDMuMyA5LjMgMzMuMiAxMy45IDMzLjIgMTguNiAzLjMgMTguNyAzLjMgMTguNyAzMy4yIDIzIDMzLjIgMjMgMCAxNS45IDAiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNMjYuNCwzMy4yaDQuM1YxMC4xaC00LjN2MjMuMVpNMjYuNCw0LjZoNC4zVjBoLTQuM3Y0LjZaIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMzQuMiIgd2lkdGg9IjQuMyIgaGVpZ2h0PSIzMy4yIiBmaWxsPSIjZmZmIi8+CiAgPHBhdGggZD0iTTQxLjksMzMuMmg0LjNWMTAuMWgtNC4zdjIzLjFaTTQxLjksNC42aDQuM1YwaC00LjN2NC42WiIgZmlsbD0iI2ZmZiIvPgogIDxwYXRoIGQ9Ik01MC4zLDMwLjFjMCwyLjEsMS4yLDMuMSw0LjcsMy4xczIuMywwLDIuOCwwdi0zYy0uMywwLS42LjEtMS4xLjEtMS4zLDAtMi4xLS4zLTIuMS0yLjF2LTE1aDIuN3YtM2gtMi43di01LjlsLTQuMywxLjV2NC40aC0yLjJ2M2gyLjJ2MTdoMFoiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNNTguOCwxN2g0LjN2LTIuMWMwLTEuNC42LTEuOSwxLjgtMS45czEuOC45LDEuOCwyLjJ2My43Yy01LDAtNS43LjQtNi43LDEuNC0xLjIsMS4yLTEuNiwyLjMtMS42LDYuOXMxLjcsNi4zLDQuMiw2LjMsMi4zLS41LDMuMS0xLjJjLjUtLjUuOC0uOSwxLjItMS40djIuNGg0LjFWMTUuNWMwLTQuMS0yLjItNS42LTYuMS01LjZzLTYuMiwxLjYtNi4yLDV2Mi4xaDBaTTY2LjcsMjEuOXY2YzAsMS42LS44LDIuNy0yLjMsMi43cy0xLjctLjUtMS43LTMuOS42LTQuOCwyLjYtNC44aDEuNFoiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNNzQuMSwzMy4yaDQuM3YtMTYuMWMwLTIuNCwxLjYtMywzLjctM3YtNC4zYy0yLjEsMC0yLjkuNS0zLjksMi43aDB2LTIuNGgtNHYyMy4xaDBaIiBmaWxsPSIjZmZmIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI4Ny45IDMyLjkgODUuOSA0MS42IDg5LjkgNDEuNiA5Ny41IDEwLjEgOTMuMiAxMC4xIDkwLjIgMjYuOCA5MC4yIDI2LjggODcuMyAxMC4xIDgyLjcgMTAuMSA4Ny45IDMyLjkiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNMTAzLjcsMjcuN2MwLDQuMywyLjksNS43LDYuMSw1LjdzNS42LTEuMSw1LjYtNC41di0zLjVoLTQuMXYyLjhjMCwxLjQtLjUsMi4zLTEuNywyLjNzLTEuNy0uOC0xLjctMi4ydi0xMi43YzAtMS44LjYtMi43LDEuNy0yLjdzMS43LjcsMS43LDIuNXYyLjVoNC4xdi0zLjVjMC0yLjctMS43LTQuNi01LjYtNC42cy02LjEsMi4zLTYuMSw2LjJ2MTEuN1oiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNMTE3LjksMjcuN2MwLDQuMywyLjksNS43LDYuMiw1LjdzNi4xLTIuMyw2LjEtNi4ydi0xMS42YzAtNC4zLTIuOS01LjctNi4yLTUuN3MtNi4xLDIuMy02LjEsNi4ydjExLjZaTTEyMi4yLDE1LjhjMC0xLjguNS0yLjksMS44LTIuOXMxLjgsMS4xLDEuOCwyLjl2MTEuOGMwLDEuOC0uNSwyLjktMS44LDIuOXMtMS44LTEuMS0xLjgtMi45di0xMS44WiIgZmlsbD0iI2ZmZiIvPgogIDxwYXRoIGQ9Ik0xMzMuMywzMy4yaDQuM1YxNS42YzAtMS44LjgtMi40LDEuOS0yLjRzMS43LjksMS43LDIuMXYxOGg0LjNWMTUuNmMwLTEuOC44LTIuNCwxLjktMi40czEuNy45LDEuNywyLjF2MThoNC4zVjE0LjRjMC0zLjQtMS45LTQuNS00LjItNC41cy0zLjEsMS4xLTMuOCwyLjJjLS45LTEuNS0yLjMtMi4yLTMuOC0yLjJzLTMuNCwxLTQuMSwyLjJoMHYtMS45aC00LjF2MjMuMWgwWiIgZmlsbD0iI2ZmZiIvPgo8L3N2Zz4=" alt="" width="153" height="42">
+      </a>
+      <nav class="site-nav" aria-label="On this page">
+        <a href="#va-lenders-reach">Overview</a>
+        <a href="#va-lenders-trust">Community</a>
+        <a href="#va-lenders-borrowers">Borrowers</a>
+        <a href="#va-lenders-scorecard">Metrics</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cta" href="#contact">Book a meeting</a>
+    </div>
+  </header>
+  </div>
+
+  <main>
+    <article class="va-lenders" aria-label="VA loan referrals for lenders and brokers">
+      <section class="hero" id="va-lenders-reach">
+        <div class="wrap">
+          <h1>Buy VA mortgage leads from Military.com</h1>
+          <p class="lede">We sell VA mortgage leads to lenders and brokers. Each lead is a service member, veteran or military family member who asked Military.com to connect them with a lender.</p>
+          <div class="actions">
+            <a class="btn" href="#contact">Claim your 20 free leads <svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a>
+          </div>
+          <aside class="hero-offer" aria-labelledby="va-lenders-offer-title">
+            <span class="hero-offer-badge">Early partner offer</span>
+            <h2 id="va-lenders-offer-title">Early partners get 20 free leads</h2>
+            <p>Book a short call with our team to claim them.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="reach-metrics" aria-label="Military.com audience at a glance">
+        <div class="wrap">
+          <div class="stats">
+            <div class="stat">
+              <div class="num">No. 1</div>
+              <p>Independent military website in the U.S. Only VA.gov and af.mil draw more visits.</p>
+            </div>
+            <div class="stat">
+              <div class="num"><span>2.4</span>x</div>
+              <p>The traffic of the next independent outlet, and more than 3x Stars and Stripes.</p>
+            </div>
+            <div class="stat">
+              <div class="num"><span>7</span>M+</div>
+              <p>Unique monthly visitors.</p>
+            </div>
+            <div class="stat">
+              <div class="num"><span>10</span>M+</div>
+              <p>Members who have signed up with us directly.</p>
+            </div>
+            <div class="stat">
+              <div class="num"><span>2</span>M+</div>
+              <p>Newsletter readers each month.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section community" id="va-lenders-trust">
+        <div class="wrap">
+          <div class="trust-head">
+            <h2 class="title">A community that trusts us by name</h2>
+            <a class="btn" href="#contact">Book a meeting <svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a>
+          </div>
+          <div class="trust-strip">
+            <div>
+              <span class="feature-icon"><svg aria-hidden="true" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"></path></svg></span>
+              <h3>They come to us on purpose</h3>
+              <p>Direct visits are Military.com&rsquo;s top traffic source.</p>
+            </div>
+            <div>
+              <span class="feature-icon"><svg aria-hidden="true" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="24"><path d="M12 6v15M3 4c4-1 7 0 9 2 2-2 5-3 9-2v14c-4-1-7 0-9 3-2-3-5-4-9-3Z"></path></svg></span>
+              <h3>A top-3 source for military families</h3>
+              <p>As ranked in Blue Star Families&rsquo; Military Family Lifestyle Survey.</p>
+            </div>
+            <div>
+              <span class="feature-icon"><svg aria-hidden="true" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="24"><circle cx="9" cy="8" r="3"></circle><path d="M3 21v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6M21 21v-3a6 6 0 0 0-4-5"></path></svg></span>
+              <h3>27 years in the community</h3>
+              <p>Founded by a veteran in 1999.</p>
+            </div>
+            <div>
+              <span class="feature-icon"><svg aria-hidden="true" fill="none" focusable="false" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24" width="24"><circle cx="12" cy="8" r="5"></circle><path d="m8 12-2 9 6-3 6 3-2-9"></path></svg></span>
+              <h3>An award-winning newsroom</h3>
+              <p>Winner of the Gerald R. Ford Journalism Prize and the Joe Galloway Award. Half our reporters served.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section lq" id="va-lenders-borrowers">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">High-intent borrowers</p>
+            <h2 class="title">Borrowers arrive informed, so your LOs have real conversations</h2>
+          </div>
+          <div class="learn-grid">
+            <div class="qual">
+              <ul>
+                <li><strong>25+ years of VA loan tools.</strong> Service members and veterans have used Military.com's VA loan guides and calculators since 2000.</li>
+                <li><strong>Actively researching their benefits.</strong> Readers use our GI Bill tools, Military Skills Translator, and homebuyer guides as they plan their next move.</li>
+                <li><strong>Learning the basics upfront.</strong> Only 32% know a VA loan may need no down payment, so our guides walk them through the fundamentals before they submit a form.</li>
+                <li><strong>Inbound and opt-in.</strong> Every lead starts with a borrower asking to hear from a lender on a site they already trust.</li>
+              </ul>
+            </div>
+            <aside class="audience-proof" aria-labelledby="va-lenders-proof-title">
+              <h3 id="va-lenders-proof-title">Our track record</h3>
+              <div class="proof-group">
+                <p class="group-label">Referrals delivered through Military.com</p>
+                <div class="proof-stats">
+                  <div class="proof-stat">
+                    <p class="proof-value" role="img" aria-label="26,000+"><span aria-hidden="true" data-count-suffix="+" data-count-to="26000">26,000+</span></p>
+                    <p class="proof-label">Mortgage referrals made to date.</p>
+                  </div>
+                  <div class="proof-stat">
+                    <p class="proof-value" role="img" aria-label="500,000+"><span aria-hidden="true" data-count-suffix="+" data-count-to="500000">500,000+</span></p>
+                    <p class="proof-label">Insurance referrals delivered.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="proof-group">
+                <p class="group-label">An affluent, educated audience</p>
+                <div class="proof-stats">
+                  <div class="proof-stat">
+                    <p class="proof-value" role="img" aria-label="44%"><span aria-hidden="true" data-count-suffix="%" data-count-to="44">44%</span></p>
+                    <p class="proof-label">Of our audience earns over $100,000.</p>
+                  </div>
+                  <div class="proof-stat">
+                    <p class="proof-value" role="img" aria-label="40%"><span aria-hidden="true" data-count-suffix="%" data-count-to="40">40%</span></p>
+                    <p class="proof-label">Hold a college degree or higher.</p>
+                  </div>
+                </div>
+              </div>
+              <div class="section-cta">
+                <a class="btn" href="#contact"><span>Connect to learn more</span> <svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="va-lenders-scorecard">
+        <div class="wrap">
+          <div class="section-heading">
+            <p class="eyebrow">Lead performance</p>
+            <h2 class="title">Detailed metrics on every lead</h2>
+            <p class="section-intro">Book a meeting with our team for volume and conversion figures.</p>
+          </div>
+          <div class="metrics-panel">
+            <div class="metrics-table-wrap" role="region" aria-label="Lead performance metrics" tabindex="0">
+              <table class="metrics-table metrics-comparison metrics-table--locked">
+                <caption>Compare the metrics available by category</caption>
+                <thead>
+                  <tr>
+                    <th scope="col">What you can explore</th>
+                    <th scope="col"><span class="comparison-heading">Volume</span><span class="comparison-description">Understand your pipeline</span></th>
+                    <th scope="col"><span class="comparison-heading">Conversion</span><span class="comparison-description">Evaluate lead performance</span></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">VA leads delivered per month</th>
+                    <td><span class="metric-value">1,248</span></td>
+                    <td><span class="metric-value">18.4%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Top states by volume</th>
+                    <td><span class="metric-value">37</span></td>
+                    <td><span class="metric-value">21.8%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Purchase / IRRRL / cash-out mix</th>
+                    <td><span class="metric-value">62%</span></td>
+                    <td><span class="metric-value">19.1%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Active duty / veteran / spouse mix</th>
+                    <td><span class="metric-value">54%</span></td>
+                    <td><span class="metric-value">23.6%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Average loan amount</th>
+                    <td><span class="metric-value">$386,400</span></td>
+                    <td><span class="metric-value">16.9%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Contact rate</th>
+                    <td><span class="metric-value">81.3%</span></td>
+                    <td><span class="metric-value">28.5%</span></td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Funded-loan rate</th>
+                    <td><span class="metric-value">14.6%</span></td>
+                    <td><span class="metric-value">12.8%</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <a class="metrics-locked-cta" href="#contact">
+              <span class="metrics-locked-icon"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18"><rect height="11" rx="2" width="16" x="4" y="10"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"></path></svg></span>
+              <span class="metrics-locked-title">Unlock detailed lead metrics</span>
+              <span class="metrics-locked-description">See volume and conversion data for the leads we deliver.</span>
+              <span class="metrics-locked-cta__button"><span>Connect to learn more</span> <svg aria-hidden="true" fill="none" focusable="false" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="statement" id="va-lenders-statement" aria-label="Positioning statement">
+        <div class="wrap statement-grid">
+          <div class="statement-heading">
+            <p class="eyebrow">Why Military.com</p>
+            <h2>Borrowers who already understand VA loans</h2>
+          </div>
+          <div class="statement-copy">
+            <p class="big">Military.com is a trusted source of well-qualified VA loan referrals for mortgage banks and brokerages.</p>
+            <p class="sub">Our readers learn how their VA benefits work, and how a VA loan can help them buy a home or lower their monthly payment, before they talk to a lender. That leads to better outcomes for borrowers, higher close rates and lower acquisition costs for you.</p>
+            <ul class="outcome-list">
+              <li>Informed borrowers</li>
+              <li>Higher close rates</li>
+              <li>Lower acquisition costs</li>
+            </ul>
+            <div class="actions">
+              <a class="btn" href="#contact">Book a meeting <svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="20"><path d="M5 12h14m-6-6 6 6-6 6"></path></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact" aria-labelledby="va-lenders-contact-title">
+        <div class="wrap contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow">Contact us</p>
+            <h2 class="title" id="va-lenders-contact-title">Interested in VA loan referrals?</h2>
+            <p>Tell us a little about your business and what you&rsquo;re looking for. Our team will get back to you.</p>
+          </div>
+          <div class="contact-form-panel">
+            <div class="mlt-sales-contact">
+              <div data-sales-request>
+                <form class="mlt-sales-contact__form" id="lender-form" method="post" action="#contact" novalidate aria-label="Advertising campaign request" onsubmit="return false">
+                  <p class="form-banner" id="form-banner" data-form-banner hidden role="alert"></p>
+                  <p class="mlt-sales-contact__hint">Fields marked * are required. Optional details help our team prepare before we connect.</p>
+                  <div class="mlt-sales-contact__fields">
+                    <label for="firstName">First name *
+                      <input id="firstName" name="firstName" type="text" placeholder="First name" autocomplete="given-name" maxlength="120" required aria-errormessage="firstName-error">
+                      <span class="field-error" id="firstName-error" hidden></span>
+                    </label>
+                    <label for="lastName">Last name *
+                      <input id="lastName" name="lastName" type="text" placeholder="Last name" autocomplete="family-name" maxlength="120" required aria-errormessage="lastName-error">
+                      <span class="field-error" id="lastName-error" hidden></span>
+                    </label>
+                    <label for="company">Company *
+                      <input id="company" name="company" type="text" placeholder="Company name" autocomplete="organization" maxlength="120" required aria-errormessage="company-error">
+                      <span class="field-error" id="company-error" hidden></span>
+                    </label>
+                    <label for="email">Work email *
+                      <input id="email" name="email" type="email" placeholder="you@company.com" autocomplete="email" maxlength="254" required aria-errormessage="email-error">
+                      <span class="field-error" id="email-error" hidden></span>
+                    </label>
+                    <label for="phone">Phone number <span class="optional">(optional)</span>
+                      <input id="phone" name="phone" type="tel" placeholder="(555) 123-4567" autocomplete="tel" inputmode="tel" maxlength="32" aria-errormessage="phone-error">
+                      <span class="field-error" id="phone-error" hidden></span>
+                    </label>
+                    <div class="field field--nmls">
+                      <label class="field-label" id="nmls-label" for="nmls">Individual or Branch NMLS # <span class="optional">(optional)</span></label>
+                      <div class="segment" role="radiogroup" aria-labelledby="nmls-label">
+                        <label class="segment-opt">
+                          <input type="radio" name="nmlsType" value="individual" checked>
+                          <span>Individual</span>
+                        </label>
+                        <label class="segment-opt">
+                          <input type="radio" name="nmlsType" value="branch">
+                          <span>Branch</span>
+                        </label>
+                      </div>
+                      <input id="nmls" name="nmls" type="text" inputmode="numeric" placeholder="123456" autocomplete="off" maxlength="12" spellcheck="false" aria-labelledby="nmls-label" aria-describedby="nmls-help" aria-errormessage="nmls-error">
+                      <p class="field-help" id="nmls-help">Enter your individual NMLS ID, or your branch NMLS ID if you originate loans under a branch.</p>
+                      <span class="field-error" id="nmls-error" hidden></span>
+                    </div>
+                  </div>
+                  <label class="goals-field" for="goals"><span>Tell us about your goals <span class="optional">(optional)</span></span>
+                    <textarea id="goals" name="goals" placeholder="Share your campaign goals, target audience and budget." rows="4" maxlength="10000"></textarea>
+                  </label>
+                  <div class="mlt-sales-contact__trap" aria-hidden="true">
+                    <label>Leave this field empty
+                      <input name="website" type="text" tabindex="-1" autocomplete="off">
+                    </label>
+                  </div>
+                  <label class="mlt-sales-contact__consent">
+                    <input id="consent" type="checkbox" name="consent" value="1" required aria-errormessage="consent-error">
+                    <span>
+                      <span>I agree to be contacted by Military.com about VA loan lead partnerships. *</span>
+                      <span class="mlt-sales-contact__privacy">Learn how we use your information in our <a href="https://www.military.com/about-us/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>.</span>
+                      <span class="field-error" id="consent-error" hidden></span>
+                    </span>
+                  </label>
+                  <button type="submit" data-sales-submit>Send to our team</button>
+                  <p class="submit-note">Preview only. Submitting does not contact Military.com.</p>
+                  <noscript><p class="submit-note">This preview form needs JavaScript. It does not send anything to Military.com.</p></noscript>
+                </form>
+              </div>
+              <section class="mlt-sales-contact__result" data-sales-result hidden tabindex="-1" role="status" aria-live="polite">
+                <span class="mlt-sales-contact__result-icon" aria-hidden="true">
+                  <svg width="36" height="36" viewBox="0 0 24 24" fill="none" focusable="false">
+                    <path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                  </svg>
+                </span>
+                <h3>Preview captured</h3>
+                <p>These details stayed in this browser. Nothing was sent to Military.com.</p>
+                <dl class="preview-summary">
+                  <div><dt>First name</dt><dd data-out="firstName"></dd></div>
+                  <div><dt>Last name</dt><dd data-out="lastName"></dd></div>
+                  <div><dt>Company</dt><dd data-out="company"></dd></div>
+                  <div><dt>Work email</dt><dd data-out="email"></dd></div>
+                  <div><dt>Phone</dt><dd data-out="phone"></dd></div>
+                  <div><dt>NMLS</dt><dd data-out="nmls"></dd></div>
+                  <div><dt>Goals</dt><dd data-out="goals"></dd></div>
+                  <div><dt>Consent</dt><dd data-out="consent"></dd></div>
+                </dl>
+                <button class="result-reset" type="button" data-sales-again>Test again</button>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <img class="footer-logo" src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iTGF5ZXJfMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2ZXJzaW9uPSIxLjEiIHZpZXdCb3g9IjAgMCAxNTMuNCA0MS42Ij4KICA8IS0tIEdlbmVyYXRvcjogQWRvYmUgSWxsdXN0cmF0b3IgMzAuMi4xLCBTVkcgRXhwb3J0IFBsdWctSW4gLiBTVkcgVmVyc2lvbjogMi4xLjEgQnVpbGQgMSkgIC0tPgogIDxwb2x5Z29uIHBvaW50cz0iNTAuMyAwIDUwLjMgMy42IDU2LjUgMS40IDU2LjUgNC42IDE1My40IDQuNiAxNTMuNCAwIDUwLjMgMCIgZmlsbD0iI2ZmZiIvPgogIDxwYXRoIGQ9Ik0wLDM3djQuNmg4My4zbDEuMS00LjZIMFpNOTMuNSwzN2wtMS4xLDQuNmg2MXYtNC42aC01OS45WiIgZmlsbD0iI2ZmZiIvPgogIDxyZWN0IHg9Ijk1LjkiIHk9IjI3LjgiIHdpZHRoPSI1LjQiIGhlaWdodD0iNS40IiBmaWxsPSIjZWUyYTI4Ii8+CiAgPHBvbHlnb24gcG9pbnRzPSIxNS45IDAgMTEuNiAyNS4zIDExLjYgMjUuMyA3LjMgMCAwIDAgMCAzMy4yIDQuMSAzMy4yIDQuMSAzLjMgNC4yIDMuMyA5LjMgMzMuMiAxMy45IDMzLjIgMTguNiAzLjMgMTguNyAzLjMgMTguNyAzMy4yIDIzIDMzLjIgMjMgMCAxNS45IDAiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNMjYuNCwzMy4yaDQuM1YxMC4xaC00LjN2MjMuMVpNMjYuNCw0LjZoNC4zVjBoLTQuM3Y0LjZaIiBmaWxsPSIjZmZmIi8+CiAgPHJlY3QgeD0iMzQuMiIgd2lkdGg9IjQuMyIgaGVpZ2h0PSIzMy4yIiBmaWxsPSIjZmZmIi8+CiAgPHBhdGggZD0iTTQxLjksMzMuMmg0LjNWMTAuMWgtNC4zdjIzLjFaTTQxLjksNC42aDQuM1YwaC00LjN2NC42WiIgZmlsbD0iI2ZmZiIvPgogIDxwYXRoIGQ9Ik01MC4zLDMwLjFjMCwyLjEsMS4yLDMuMSw0LjcsMy4xczIuMywwLDIuOCwwdi0zYy0uMywwLS42LjEtMS4xLjEtMS4zLDAtMi4xLS4zLTIuMS0yLjF2LTE1aDIuN3YtM2gtMi43di01LjlsLTQuMywxLjV2NC40aC0yLjJ2M2gyLjJ2MTdoMFoiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNNTguOCwxN2g0LjN2LTIuMWMwLTEuNC42LTEuOSwxLjgtMS45czEuOC45LDEuOCwyLjJ2My43Yy01LDAtNS43LjQtNi43LDEuNC0xLjIsMS4yLTEuNiwyLjMtMS42LDYuOXMxLjcsNi4zLDQuMiw2LjMsMi4zLS41LDMuMS0xLjJjLjUtLjUuOC0uOSwxLjItMS40djIuNGg0LjFWMTUuNWMwLTQuMS0yLjItNS42LTYuMS01LjZzLTYuMiwxLjYtNi4yLDV2Mi4xaDBaTTY2LjcsMjEuOXY2YzAsMS42LS44LDIuNy0yLjMsMi43cy0xLjctLjUtMS43LTMuOS42LTQuOCwyLjYtNC44aDEuNFoiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNNzQuMSwzMy4yaDQuM3YtMTYuMWMwLTIuNCwxLjYtMywzLjctM3YtNC4zYy0yLjEsMC0yLjkuNS0zLjksMi43aDB2LTIuNGgtNHYyMy4xaDBaIiBmaWxsPSIjZmZmIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI4Ny45IDMyLjkgODUuOSA0MS42IDg5LjkgNDEuNiA5Ny41IDEwLjEgOTMuMiAxMC4xIDkwLjIgMjYuOCA5MC4yIDI2LjggODcuMyAxMC4xIDgyLjcgMTAuMSA4Ny45IDMyLjkiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNMTAzLjcsMjcuN2MwLDQuMywyLjksNS43LDYuMSw1LjdzNS42LTEuMSw1LjYtNC41di0zLjVoLTQuMXYyLjhjMCwxLjQtLjUsMi4zLTEuNywyLjNzLTEuNy0uOC0xLjctMi4ydi0xMi43YzAtMS44LjYtMi43LDEuNy0yLjdzMS43LjcsMS43LDIuNXYyLjVoNC4xdi0zLjVjMC0yLjctMS43LTQuNi01LjYtNC42cy02LjEsMi4zLTYuMSw2LjJ2MTEuN1oiIGZpbGw9IiNmZmYiLz4KICA8cGF0aCBkPSJNMTE3LjksMjcuN2MwLDQuMywyLjksNS43LDYuMiw1LjdzNi4xLTIuMyw2LjEtNi4ydi0xMS42YzAtNC4zLTIuOS01LjctNi4yLTUuN3MtNi4xLDIuMy02LjEsNi4ydjExLjZaTTEyMi4yLDE1LjhjMC0xLjguNS0yLjksMS44LTIuOXMxLjgsMS4xLDEuOCwyLjl2MTEuOGMwLDEuOC0uNSwyLjktMS44LDIuOXMtMS44LTEuMS0xLjgtMi45di0xMS44WiIgZmlsbD0iI2ZmZiIvPgogIDxwYXRoIGQ9Ik0xMzMuMywzMy4yaDQuM1YxNS42YzAtMS44LjgtMi40LDEuOS0yLjRzMS43LjksMS43LDIuMXYxOGg0LjNWMTUuNmMwLTEuOC44LTIuNCwxLjktMi40czEuNy45LDEuNywyLjF2MThoNC4zVjE0LjRjMC0zLjQtMS45LTQuNS00LjItNC41cy0zLjEsMS4xLTMuOCwyLjJjLS45LTEuNS0yLjMtMi4yLTMuOC0yLjJzLTMuNCwxLTQuMSwyLjJoMHYtMS45aC00LjF2MjMuMWgwWiIgZmlsbD0iI2ZmZiIvPgo8L3N2Zz4=" alt="Military.com" width="140" height="38">
+        <p class="footer-blurb">Internal preview of VA Loan Solutions for Lenders. Form edits here stay in the browser.</p>
+      </div>
+      <section aria-labelledby="footer-network">
+        <h2 id="footer-network">Military.com Network</h2>
+        <ul>
+          <li><a href="https://www.military.com/air-force" target="_blank" rel="noopener noreferrer">Air Force</a></li>
+          <li><a href="https://www.military.com/army" target="_blank" rel="noopener noreferrer">Army</a></li>
+          <li><a href="https://www.military.com/coast-guard" target="_blank" rel="noopener noreferrer">Coast Guard</a></li>
+          <li><a href="https://www.military.com/marine-corps" target="_blank" rel="noopener noreferrer">Marine Corps</a></li>
+          <li><a href="https://www.military.com/navy" target="_blank" rel="noopener noreferrer">Navy</a></li>
+          <li><a href="https://www.military.com/space-force" target="_blank" rel="noopener noreferrer">Space Force</a></li>
+        </ul>
+      </section>
+      <section aria-labelledby="footer-about">
+        <h2 id="footer-about">About Military.com</h2>
+        <ul>
+          <li><a href="https://www.military.com/about-us" target="_blank" rel="noopener noreferrer">About Us &amp; Press Room</a></li>
+          <li><a href="https://www.military.com/contact/" target="_blank" rel="noopener noreferrer">Contact Us</a></li>
+          <li><a href="https://www.military.com/about-us/advertising-and-sales" target="_blank" rel="noopener noreferrer">Advertise with Us</a></li>
+          <li><a href="https://www.military.com/about-us/va-loans" target="_blank" rel="noopener noreferrer">VA Loan Solutions for Lenders</a></li>
+          <li><a href="https://www.military.com/about-us/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+        </ul>
+      </section>
+    </div>
+    <div class="footer-base">
+      <ul class="social" aria-label="Follow Military.com">
+        <li><a href="https://www.youtube.com/user/MilcomVids" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+        <li><a href="https://www.facebook.com/Militarydotcom" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+        <li><a href="https://www.instagram.com/militarydotcom/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://x.com/militarydotcom" target="_blank" rel="noopener noreferrer">X</a></li>
+        <li><a href="https://www.linkedin.com/company/military.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+      <a class="support-link" href="https://www.military.com/contact/" target="_blank" rel="noopener noreferrer">Customer Support</a>
+    </div>
+  </footer>
+  <script>
+(() => {
+  const root = document.documentElement;
+  const bar = document.querySelector("[data-preview-bar]");
+  const chrome = document.querySelector(".sticky-chrome");
+  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  const syncChrome = () => {
+    if (!chrome) return;
+    root.style.setProperty("--chrome-h", `${chrome.offsetHeight}px`);
+  };
+
+  if (bar) {
+    const storageKey = "vaLenderPreviewBar";
+    if (window.sessionStorage.getItem(storageKey) === "hidden") {
+      bar.hidden = true;
+    }
+    const dismiss = bar.querySelector("[data-preview-dismiss]");
+    if (dismiss) {
+      dismiss.addEventListener("click", () => {
+        bar.hidden = true;
+        window.sessionStorage.setItem(storageKey, "hidden");
+        syncChrome();
+      });
+    }
+  }
+
+  syncChrome();
+  window.addEventListener("resize", syncChrome);
+  if ("ResizeObserver" in window && chrome) {
+    const observer = new ResizeObserver(syncChrome);
+    observer.observe(chrome);
+  }
+
+  const contact = document.querySelector("#contact");
+  if (contact) {
+    contact.setAttribute("tabindex", "-1");
+    document.querySelectorAll('a[href="#contact"]').forEach((link) => {
+      link.addEventListener("click", (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+        event.preventDefault();
+        if (window.location.hash !== "#contact") {
+          history.pushState(null, "", "#contact");
+        }
+        contact.focus({ preventScroll: true });
+        contact.scrollIntoView({
+          behavior: reducedMotion.matches ? "auto" : "smooth",
+          block: "start",
+        });
+      });
+    });
+  }
+
+  const form = document.querySelector("#lender-form");
+  const request = document.querySelector("[data-sales-request]");
+  const result = document.querySelector("[data-sales-result]");
+  const banner = document.querySelector("[data-form-banner]");
+  if (!form || !request || !result) return;
+
+  const nmlsInput = document.querySelector("#nmls");
+  if (nmlsInput) {
+    nmlsInput.addEventListener("input", () => {
+      const digits = nmlsInput.value.replace(/\D/g, "").slice(0, 12);
+      if (digits !== nmlsInput.value) nmlsInput.value = digits;
+    });
+  }
+
+  const phoneInput = document.querySelector("#phone");
+  if (phoneInput) {
+    phoneInput.addEventListener("blur", () => {
+      phoneInput.value = formatPhone(phoneInput.value);
+    });
+  }
+
+  const fieldIds = ["firstName", "lastName", "company", "email", "phone", "nmls", "consent"];
+
+  form.addEventListener("input", (event) => {
+    const target = event.target;
+    if (!(target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement)) return;
+    clearError(target.id);
+    if (banner) banner.hidden = true;
+  });
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    let firstInvalid = "";
+    fieldIds.forEach((id) => {
+      const message = validateField(id);
+      const valid = setError(id, message);
+      if (!valid && !firstInvalid) firstInvalid = id;
+    });
+
+    if (firstInvalid) {
+      if (banner) {
+        banner.hidden = false;
+        banner.textContent = "Please fix the highlighted fields.";
+      }
+      const control = document.getElementById(firstInvalid);
+      if (control) {
+        control.focus();
+        control.scrollIntoView({
+          behavior: reducedMotion.matches ? "auto" : "smooth",
+          block: "center",
+        });
+      }
+      return;
+    }
+
+    fillSummary();
+    request.hidden = true;
+    result.hidden = false;
+    if (contact) {
+      contact.scrollIntoView({
+        behavior: reducedMotion.matches ? "auto" : "smooth",
+        block: "start",
+      });
+    }
+    result.focus();
+  });
+
+  const again = result.querySelector("[data-sales-again]");
+  if (again) {
+    again.addEventListener("click", () => {
+      form.reset();
+      fieldIds.forEach(clearError);
+      if (banner) {
+        banner.hidden = true;
+        banner.textContent = "";
+      }
+      result.hidden = true;
+      request.hidden = false;
+      const first = document.getElementById("firstName");
+      if (first) first.focus();
+      if (contact) {
+        contact.scrollIntoView({
+          behavior: reducedMotion.matches ? "auto" : "smooth",
+          block: "start",
+        });
+      }
+    });
+  }
+
+  const counters = document.querySelectorAll("[data-count-to]");
+  if (!reducedMotion.matches && "IntersectionObserver" in window) {
+    const format = new Intl.NumberFormat("en-US");
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(({ target, isIntersecting }) => {
+        if (!isIntersecting) return;
+        counterObserver.unobserve(target);
+        const end = Number(target.dataset.countTo);
+        const suffix = target.dataset.countSuffix || "";
+        const start = performance.now();
+        const tick = (now) => {
+          const progress = Math.min((now - start) / 1400, 1);
+          const eased = 1 - Math.pow(1 - progress, 2);
+          target.textContent = format.format(Math.floor(end * eased)) + suffix;
+          if (progress < 1) requestAnimationFrame(tick);
+        };
+        target.textContent = `0${suffix}`;
+        requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach((counter) => counterObserver.observe(counter));
+  }
+
+  function validateField(id) {
+    const el = document.getElementById(id);
+    if (!el) return "";
+    if (id === "consent") {
+      return el.checked ? "" : "Confirm Military.com can contact you about VA loan lead partnerships.";
+    }
+    const value = el.value.trim();
+    if (id === "firstName") return value ? "" : "Enter a first name.";
+    if (id === "lastName") return value ? "" : "Enter a last name.";
+    if (id === "company") return value ? "" : "Enter a company name.";
+    if (id === "email") {
+      if (!value) return "Enter a work email.";
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) return "Enter a valid work email, like you@company.com.";
+      return "";
+    }
+    if (id === "phone") {
+      if (!value) return "";
+      const digits = value.replace(/\D/g, "");
+      if (digits.length < 10 || digits.length > 15) return "Enter a phone number with 10 to 15 digits.";
+      return "";
+    }
+    if (id === "nmls") {
+      if (!value) return "";
+      if (!/^\d{4,12}$/.test(value)) return "Enter 4 to 12 digits, or leave NMLS blank.";
+      return "";
+    }
+    return "";
+  }
+
+  function setError(id, message) {
+    const el = document.getElementById(id);
+    const error = document.getElementById(`${id}-error`);
+    const invalid = Boolean(message);
+    if (el) {
+      if (invalid) el.setAttribute("aria-invalid", "true");
+      else el.removeAttribute("aria-invalid");
+      const consentLabel = id === "consent" ? el.closest(".mlt-sales-contact__consent") : null;
+      if (consentLabel) consentLabel.classList.toggle("is-invalid", invalid);
+    }
+    if (error) {
+      error.hidden = !invalid;
+      error.textContent = message || "";
+    }
+    return !invalid;
+  }
+
+  function clearError(id) {
+    if (!id) return;
+    setError(id, "");
+  }
+
+  function fillSummary() {
+    const typeInput = form.querySelector('input[name="nmlsType"]:checked');
+    const nmlsValue = document.getElementById("nmls").value.trim();
+    const nmlsType = typeInput ? typeInput.value : "individual";
+    const goals = document.getElementById("goals").value.trim();
+    const values = {
+      firstName: document.getElementById("firstName").value.trim(),
+      lastName: document.getElementById("lastName").value.trim(),
+      company: document.getElementById("company").value.trim(),
+      email: document.getElementById("email").value.trim(),
+      phone: displayPhone(document.getElementById("phone").value),
+      nmls: nmlsValue
+        ? `${nmlsType === "branch" ? "Branch" : "Individual"} · ${nmlsValue}`
+        : "Not provided",
+      goals: goals || "Not provided",
+      consent: "Agreed",
+    };
+    result.querySelectorAll("[data-out]").forEach((node) => {
+      node.textContent = values[node.dataset.out] || "";
+    });
+  }
+
+  function displayPhone(value) {
+    const trimmed = value.trim();
+    if (!trimmed) return "Not provided";
+    const digits = trimmed.replace(/\D/g, "");
+    if (digits.length === 10) {
+      return `(${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6)}`;
+    }
+    if (digits.length === 11 && digits.startsWith("1")) {
+      return `+1 (${digits.slice(1, 4)}) ${digits.slice(4, 7)}-${digits.slice(7)}`;
+    }
+    return trimmed;
+  }
+
+  function formatPhone(value) {
+    const trimmed = value.trim();
+    if (!trimmed) return "";
+    const digits = trimmed.replace(/\D/g, "");
+    if (digits.length === 10) {
+      return `(${digits.slice(0, 3)}) ${digits.slice(3, 6)}-${digits.slice(6)}`;
+    }
+    if (digits.length === 11 && digits.startsWith("1")) {
+      return `+1 (${digits.slice(1, 4)}) ${digits.slice(4, 7)}-${digits.slice(7)}`;
+    }
+    return trimmed;
+  }
+})();
+
+  </script>
+</body>
+</html>
